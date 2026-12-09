@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "rn-press-vmos": {
+      "path": "sources/rn-press-vmos.txt",
+      "url": "https://prensa.rionegro.gov.ar/articulo/60021/mas-de-30-intendentes-recorrieron-el-proyecto-vmos-en-punta-colorada",
+      "title": "Más de 30 intendentes recorrieron el proyecto VMOS en Punta Colorada"
+    }
+  },
+  "claims": [
+    {
+      "id": "vmos-workers",
+      "text": "The VMOS oil pipeline works employ more than 1,500 people at the same time, 80% of them from Río Negro.",
+      "source": "rn-press-vmos",
+      "date": "2026-07-01",
+      "confidence": "verified",
+      "quote": "La obra emplea actualmente a más de 1.500 trabajadores de manera simultánea en sus distintos frentes, con un 80% de mano de obra rionegrina.",
+      "fingerprint": "75d098a882e0"
+    },
+    {
+      "id": "sierra-grande-locals",
+      "text": "More than 600 residents of Sierra Grande already work on the construction.",
+      "source": "rn-press-vmos",
+      "date": "2026-07-01",
+      "confidence": "verified",
+      "quote": "más de 600 vecinos y vecinas de Sierra Grande ya están trabajando [...]",
+      "fingerprint": "e9c4e477dd78"
+    },
+    {
+      "id": "vmos-workers-rounded",
+      "text": "The VMOS works employ 2,000 people, 80% of them local.",
+      "source": "rn-press-vmos",
+      "date": "2026-07-01",
+      "confidence": "verified",
+      "quote": "La obra emplea a 2.000 trabajadores, con un 80% de mano de obra local."
+    },
+    {
+      "id": "vmos-peak",
+      "text": "Construction is expected to peak at around 2,000 workers.",
+      "date": "2026-07",
+      "confidence": "probable"
+    }
+  ]
+}
